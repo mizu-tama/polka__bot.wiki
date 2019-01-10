@@ -7,3 +7,4 @@ Welcome to the polka__bot wiki!
 ## git
 * [gitを使った開発の流れとgitコマンドの基本操作](https://qiita.com/suzutsuki0220/items/be10604e9e13126eba44)
 * [トピックブランチと統合ブランチでの運用例](https://backlog.com/ja/git-tutorial/stepup/stepup1_5.html)
+* [GitHubのissueを使いこなす！](https://firegoby.jp/archives/2503)
